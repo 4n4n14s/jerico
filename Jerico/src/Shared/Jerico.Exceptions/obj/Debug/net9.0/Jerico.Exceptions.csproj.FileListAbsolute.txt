@@ -1,0 +1,11 @@
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\bin\Debug\net9.0\Jerico.Exceptions.deps.json
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\bin\Debug\net9.0\Jerico.Exceptions.dll
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\bin\Debug\net9.0\Jerico.Exceptions.pdb
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\obj\Debug\net9.0\Jerico.Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\obj\Debug\net9.0\Jerico.Exceptions.AssemblyInfoInputs.cache
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\obj\Debug\net9.0\Jerico.Exceptions.AssemblyInfo.cs
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\obj\Debug\net9.0\Jerico.Exceptions.csproj.CoreCompileInputs.cache
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\obj\Debug\net9.0\Jerico.Exceptions.dll
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\obj\Debug\net9.0\refint\Jerico.Exceptions.dll
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\obj\Debug\net9.0\Jerico.Exceptions.pdb
+D:\workspace\jerico\Jerico\src\Shared\Jerico.Exceptions\obj\Debug\net9.0\ref\Jerico.Exceptions.dll

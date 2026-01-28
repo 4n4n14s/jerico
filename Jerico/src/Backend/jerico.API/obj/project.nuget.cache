@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "lzj/4aUEnKs=",
+  "success": true,
+  "projectFilePath": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\Jerico.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\anani\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "C:\\Users\\anani\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\anani\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.1.0\\swashbuckle.aspnetcore.swaggerui.10.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

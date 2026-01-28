@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared\Jerico.Communication\Jerico.Communication.csproj" />
+    <ProjectReference Include="..\..\Shared\Jerico.Exceptions\Jerico.Exceptions.csproj" />
+    <ProjectReference Include="..\Jerico.Domain\Jerico.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

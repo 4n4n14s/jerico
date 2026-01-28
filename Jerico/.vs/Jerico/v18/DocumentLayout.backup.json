@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\workspace\\jerico\\Jerico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|d:\\workspace\\jerico\\jerico\\src\\backend\\jerico.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|solutionrelative:src\\backend\\jerico.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC140668-DB52-4C8D-AEC1-5DC949BB23D1}|src\\Shared\\Jerico.Communication\\Jerico.Communication.csproj|d:\\workspace\\jerico\\jerico\\src\\shared\\jerico.communication\\response\\responseregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC140668-DB52-4C8D-AEC1-5DC949BB23D1}|src\\Shared\\Jerico.Communication\\Jerico.Communication.csproj|solutionrelative:src\\shared\\jerico.communication\\response\\responseregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC140668-DB52-4C8D-AEC1-5DC949BB23D1}|src\\Shared\\Jerico.Communication\\Jerico.Communication.csproj|d:\\workspace\\jerico\\jerico\\src\\shared\\jerico.communication\\request\\requesteregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC140668-DB52-4C8D-AEC1-5DC949BB23D1}|src\\Shared\\Jerico.Communication\\Jerico.Communication.csproj|solutionrelative:src\\shared\\jerico.communication\\request\\requesteregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|d:\\workspace\\jerico\\jerico\\src\\backend\\jerico.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|solutionrelative:src\\backend\\jerico.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|d:\\workspace\\jerico\\jerico\\src\\backend\\jerico.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|solutionrelative:src\\backend\\jerico.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|d:\\workspace\\jerico\\jerico\\src\\backend\\jerico.api\\jerico.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|solutionrelative:src\\backend\\jerico.api\\jerico.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|d:\\workspace\\jerico\\jerico\\src\\backend\\jerico.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8EF32DC5-2DA5-448F-A5DC-80B7EA8370D5}|src\\Backend\\jerico.API\\Jerico.API.csproj|solutionrelative:src\\backend\\jerico.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResponseRegisterUserJson.cs",
+              "DocumentMoniker": "D:\\workspace\\jerico\\Jerico\\src\\Shared\\Jerico.Communication\\Response\\ResponseRegisterUserJson.cs",
+              "RelativeDocumentMoniker": "src\\Shared\\Jerico.Communication\\Response\\ResponseRegisterUserJson.cs",
+              "ToolTip": "D:\\workspace\\jerico\\Jerico\\src\\Shared\\Jerico.Communication\\Response\\ResponseRegisterUserJson.cs*",
+              "RelativeToolTip": "src\\Shared\\Jerico.Communication\\Response\\ResponseRegisterUserJson.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T23:52:55.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\Backend\\jerico.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\Backend\\jerico.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-27T23:25:36.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Backend\\jerico.API\\Program.cs",
+              "ToolTip": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\Program.cs",
+              "RelativeToolTip": "src\\Backend\\jerico.API\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T23:12:40.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RequesteRegisterUserJson.cs",
+              "DocumentMoniker": "D:\\workspace\\jerico\\Jerico\\src\\Shared\\Jerico.Communication\\Request\\RequesteRegisterUserJson.cs",
+              "RelativeDocumentMoniker": "src\\Shared\\Jerico.Communication\\Request\\RequesteRegisterUserJson.cs",
+              "ToolTip": "D:\\workspace\\jerico\\Jerico\\src\\Shared\\Jerico.Communication\\Request\\RequesteRegisterUserJson.cs",
+              "RelativeToolTip": "src\\Shared\\Jerico.Communication\\Request\\RequesteRegisterUserJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T23:07:25.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Backend\\jerico.API\\appsettings.json",
+              "ToolTip": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\appsettings.json",
+              "RelativeToolTip": "src\\Backend\\jerico.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-27T23:05:16.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "src\\Backend\\jerico.API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\Controllers\\UserController.cs*",
+              "RelativeToolTip": "src\\Backend\\jerico.API\\Controllers\\UserController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T22:58:25.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Jerico.API.csproj",
+              "DocumentMoniker": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\Jerico.API.csproj",
+              "RelativeDocumentMoniker": "src\\Backend\\jerico.API\\Jerico.API.csproj",
+              "ToolTip": "D:\\workspace\\jerico\\Jerico\\src\\Backend\\jerico.API\\Jerico.API.csproj",
+              "RelativeToolTip": "src\\Backend\\jerico.API\\Jerico.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-26T18:40:20.42Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

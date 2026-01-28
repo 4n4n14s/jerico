@@ -1,0 +1,15 @@
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\bin\Debug\net9.0\Jerico.Infrastructure.deps.json
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\bin\Debug\net9.0\Jerico.Infrastructure.dll
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\bin\Debug\net9.0\Jerico.Infrastructure.pdb
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\bin\Debug\net9.0\Jerico.Domain.dll
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\bin\Debug\net9.0\Jerico.Domain.pdb
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\Jerico.Infrastructure.csproj.AssemblyReference.cache
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\Jerico.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\Jerico.Infrastructure.AssemblyInfoInputs.cache
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\Jerico.Infrastructure.AssemblyInfo.cs
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\Jerico.Infrastructure.csproj.CoreCompileInputs.cache
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\Jerico.I.E811AADC.Up2Date
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\Jerico.Infrastructure.dll
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\refint\Jerico.Infrastructure.dll
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\Jerico.Infrastructure.pdb
+D:\workspace\jerico\Jerico\src\Backend\Jerico.Infrastructure\obj\Debug\net9.0\ref\Jerico.Infrastructure.dll

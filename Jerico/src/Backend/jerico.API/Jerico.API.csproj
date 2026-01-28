@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.11" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared\Jerico.Communication\Jerico.Communication.csproj" />
+    <ProjectReference Include="..\..\Shared\Jerico.Exceptions\Jerico.Exceptions.csproj" />
+    <ProjectReference Include="..\Jerico.Application\Jerico.Application.csproj" />
+  </ItemGroup>
+
+</Project>
